@@ -7,7 +7,7 @@ SMTP や `mail()` は使わず、HTTPS の API だけで送信します。
 
 ## 要件
 
-- MediaWiki 1.43 以降
+- MediaWiki 1.43 以降（1.47 LTS に対応）
 - Cloudflare で Email Sending 用のドメインを設定済みであること
 
 ## インストール
